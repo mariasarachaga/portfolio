@@ -1,3 +1,10 @@
+/* ═══ LETRA "g" ═══ Syne trae una g de cola abierta que parece cortada; usamos su g alternativa (ss04) */
+@font-face{font-family:'Syne';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/syne-g.woff2) format('woff2');unicode-range:U+0067}
+@font-face{font-family:'Syne';font-style:normal;font-weight:500;font-display:swap;src:url(assets/fonts/syne-g.woff2) format('woff2');unicode-range:U+0067}
+@font-face{font-family:'Syne';font-style:normal;font-weight:600;font-display:swap;src:url(assets/fonts/syne-g.woff2) format('woff2');unicode-range:U+0067}
+@font-face{font-family:'Syne';font-style:normal;font-weight:700;font-display:swap;src:url(assets/fonts/syne-g.woff2) format('woff2');unicode-range:U+0067}
+@font-face{font-family:'Syne';font-style:normal;font-weight:800;font-display:swap;src:url(assets/fonts/syne-g.woff2) format('woff2');unicode-range:U+0067}
+
 /* ═══ CARPETAS (órbita de 10) ═══ */
 .work-orbit-ring:hover,
 .work-orbit-ring:hover .rf-animator,
@@ -204,3 +211,30 @@
 }
 #contact .contact-pre{padding-top:230px}
 @media(max-width:540px){.cbig{font-size:9.2vw}}
+
+/* ═══ FRASES DE LAS CARPETAS ═══ */
+.rf-tag{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#rf-tip{
+  position:fixed;z-index:800;left:0;top:0;width:max-content;max-width:min(270px,calc(100vw - 24px));
+  padding:11px 15px;background:#fff;color:#000;border:3px solid #000;box-shadow:5px 5px 0 #000;
+  font-family:var(--fd);font-size:16px;font-weight:700;line-height:1.25;text-align:center;
+  pointer-events:none;visibility:hidden;
+}
+#rf-tip::after{
+  content:'';position:absolute;left:calc(50% + var(--dx,0px) - 7px);top:100%;
+  width:14px;height:9px;background:#fff;border:3px solid #000;border-top:none;
+}
+#rf-tip.below::after{top:auto;bottom:100%;border:3px solid #000;border-bottom:none}
+#rf-tip.on{visibility:visible;animation:tipIn .18s steps(4)}
+@keyframes tipIn{from{clip-path:inset(50% 50% 50% 50%)}to{clip-path:inset(-12px)}}
+@media(max-width:700px){
+  .rf-tag{
+    position:static;width:150px;height:auto;clip-path:none;overflow:visible;white-space:normal;
+    margin-top:7px;font-family:var(--fd);font-size:13px;font-weight:500;line-height:1.3;color:#fff;text-align:center;
+  }
+  #rf-tip{display:none}
+}
+@media(prefers-reduced-motion:reduce){#rf-tip.on{animation:none}}
+
+/* Aire para que la g no toque el renglón de abajo */
+.cbig{line-height:1.32}
