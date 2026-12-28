@@ -8,7 +8,7 @@
     ivo:       ['¡Frenamos el stock erróneo antes de que llegue a la tienda!', 'We catch bad stock data before it hits the store!'],
     crops:     ['¿Puede una IA adivinar la próxima cosecha?', 'Can AI guess the next harvest?'],
     houses:    ['¿Cuánto vale tu casa? ¡Que lo diga el modelo!', 'What’s a house worth? Ask the model!'],
-    cells:     ['¡Acertar casi siempre no alcanza!', 'Being right most of the time isn’t enough!'],
+    cells:     ['¡90 % de aciertos y se le escapaba el cáncer!', '90% accurate, and still missing cancer!'],
     war:       ['¿Qué jugadores te hacen ganar partidos?', 'Which players actually win you games?'],
     net:       ['¡Armé una red neuronal desde cero!', 'I built a neural network from scratch!']
   };

@@ -203,13 +203,14 @@
   #pw *{transition:none !important}
 }
 
-/* ═══ Transición entre Trabajo y Contacto ═══ */
-#contact{
-  margin-top:260px !important;
-  -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 220px);
-  mask-image:linear-gradient(to bottom,transparent 0,#000 220px);
+/* ═══ De Trabajo a Contacto: azul continuo, sin franja negra ═══ */
+#work-bg{
+  -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 420px);
+  mask-image:linear-gradient(to bottom,transparent 0,#000 420px);
 }
-#contact .contact-pre{padding-top:230px}
+#work .section-inner{padding-bottom:40px}
+#contact{margin-top:0 !important;min-height:0;background:var(--blue)}
+#contact .contact-pre{padding-top:50px}
 @media(max-width:540px){.cbig{font-size:9.2vw}}
 
 /* ═══ FRASES DE LAS CARPETAS ═══ */
@@ -238,3 +239,10 @@
 
 /* Aire para que la g no toque el renglón de abajo */
 .cbig{line-height:1.32}
+
+/* ═══ WHO AM I: texto más legible ═══ */
+.about-p{
+  font-family:var(--fd);font-style:normal;font-weight:400;
+  font-size:clamp(18px,1.7vw,24px);line-height:1.6;color:var(--text);
+}
+.about-p strong{color:var(--green);font-weight:700}
