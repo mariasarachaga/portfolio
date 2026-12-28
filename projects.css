@@ -246,3 +246,17 @@
   font-size:clamp(18px,1.7vw,24px);line-height:1.6;color:var(--text);
 }
 .about-p strong{color:var(--green);font-weight:700}
+
+/* Foto en una ventanita retro */
+.about-photo{width:min(300px,78vw);margin:0;flex:none;background:#000;border:3px solid #000;outline:2px solid #fdf583;box-shadow:10px 10px 0 var(--blue)}
+.about-photo-bar{
+  display:flex;align-items:center;gap:6px;padding:7px 8px;border-bottom:3px solid #000;
+  background:repeating-conic-gradient(#fdf583 0% 25%,#fff9c4 0% 50%) 50% / 8px 8px;
+}
+.about-photo-bar span{margin-right:auto;padding:2px 7px;background:#fff9c4;color:#000;font-family:var(--fm);font-size:12px;font-weight:500}
+.about-photo-bar i{width:13px;height:13px;background:#fff;border:2px solid #000}
+.about-photo img{display:block;width:100%;height:auto}
+@media(min-width:960px){
+  .about-p-box{flex:1 1 0;min-width:0}
+  .about-photo{width:clamp(230px,23vw,320px);margin-left:auto;margin-right:12px}
+}
